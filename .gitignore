@@ -1,0 +1,29 @@
+# Python specific files
+__pycache__/
+*.py[cod]
+*.so
+venv/
+env/
+.Python/
+pip-log.txt
+pip-delete-this-directory.txt
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Sensitive data
+.env
+
+# VS Code specific files
+.vscode/
+.idea/
+__pycache__/
+
+.ruff_cache/
+
+# Operating System specific files
+.DS_Store
+Thumbs.db
+*.swp
+*~

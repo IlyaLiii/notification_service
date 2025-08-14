@@ -1,0 +1,29 @@
+# Database
+DATABASE_URL=postgresql://user:password@localhost/notification_db
+
+# Redis
+REDIS_URL=redis://localhost:6379
+
+# Email settings
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your-email@gmail.com
+SMTP_PASSWORD=your-app-password
+
+# Telegram settings
+TELEGRAM_BOT_TOKEN=your-telegram-bot-token
+
+# SMS settings (Twilio example)
+TWILIO_ACCOUNT_SID=your-twilio-account-sid
+TWILIO_AUTH_TOKEN=your-twilio-auth-token
+TWILIO_PHONE_NUMBER=your-twilio-phone-number
+
+# Security
+SECRET_KEY=your-secret-key-here
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+
+# App settings
+DEBUG=True
+API_V1_STR=/api/v1
+PROJECT_NAME=Notification System
